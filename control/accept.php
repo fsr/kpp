@@ -25,3 +25,19 @@
     //}
 	
 ?>
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protokoll Akzeptiert - <?php echo $_GET[$dir]; ?></title>
+    <link rel="stylesheet" href="/pico.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Protokoll wurde akzeptiert</h1>
+        <p><strong>Das Protokoll für "<?php echo htmlspecialchars($_GET[$dir]); ?>" wurde erfolgreich akzeptiert.</strong></p>
+    </div>
+</body>
+</html>

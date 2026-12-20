@@ -13,7 +13,7 @@
 			$file = 'file'.$i;
 			if(array_key_exists($file, $_GET) == FALSE)
 				break;
-		
+			
 			unlink('/var/lib/kpp/unverified/'.$_GET[$file]);
 		}
     //} else {
@@ -21,3 +21,19 @@
     //}
 	
 ?>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protokoll Abgelehnt</title>
+    <link rel="stylesheet" href="/pico.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Protokoll wurde abgelehnt</h1>
+        <p><strong>Das Protokoll wurde erfolgreich entfernt.</strong></p>
+        <p>Nicht mehr zugreifbar.</p>
+    </div>
+</body>
+</html>
